@@ -92,7 +92,7 @@ chmod +x menu.sh
 | Blackjack / oczko | S_Ostalski |
 | Poker | Krystian |
 | Plinko | Szymon |
-| Ruletka | (?) |
+| Ruletka | Krysia |
 | Sloty | (?) |
 
 ---
@@ -104,7 +104,7 @@ chmod +x menu.sh
 - [ ] Blackjack (SO)
 - [ ] Poker (Krystian)
 - [ ] Plinko (Szymon2)
-
+- [ ] Ruletka (Krysia)
 
 ---
 
