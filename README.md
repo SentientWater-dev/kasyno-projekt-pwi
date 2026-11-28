@@ -88,7 +88,7 @@ chmod +x menu.sh
 
 | Gra | Autor |
 |---|---|
-| Orzeł i reszka | szablon |
+| Orzeł i reszka(szablon) | Natalia |
 | Blackjack / oczko | S_Ostalski |
 | Poker | Krystian |
 | Plinko | Szymon |
@@ -100,7 +100,11 @@ chmod +x menu.sh
 ## To do
 
 - [ ] Plik kompilujący (NM)
-- [ ] Dodatkowy review szablonu (NM)
+- [ ] Dodatkowy review szablonu (MG)
+- [ ] Blackjack (SO)
+- [ ] Poker (Krystian)
+- [ ] Plinko (Szymon2)
+
 
 ---
 
