@@ -13,7 +13,7 @@ const Pieniadze BILANS_PO_RESECIE=1000;
 const string PLIK="bilans.txt";
 
 Pieniadze dodaj(Pieniadze a, Pieniadze b){
-    if(a>LIMIT or b>LIMIT-a){
+    if(a>LIMIT-b){
         throw overflow_error("Przekroczono limit pieniedzy.");
     }
     return a+b;
@@ -39,6 +39,9 @@ Pieniadze tekstNaLiczbe(const string& tekst){
     }
     catch (const out_of_range&){
         throw runtime_error("Wpisana liczba jest za duza.");
+    }
+    catch (const invalid_argument&){
+        throw runtime_error("Podany tekst nie jest interpretowalny jako liczba.");
     }
 }
 
