@@ -38,7 +38,7 @@ Pieniadze tekstNaLiczbe(const string& tekst){
         return stoull(tekst);
     }
     catch (const out_of_range&){
-        throw runtime_error("Wpisana liczba jest za duża.");
+        throw runtime_error("Wpisana liczba jest zbyt duża.");
     }
     catch (const invalid_argument&){
         throw runtime_error("Podany tekst nie jest interpretowalny jako liczba.");
@@ -88,7 +88,7 @@ Pieniadze wczytajStawke(Pieniadze bilans){
         throw runtime_error("Minimalna stawka to "+to_string(MIN_STAWKA)+".");
     }
     if(stawka>bilans) {
-        throw runtime_error("Nie masz wystarczającej ilości pieniedzy.");
+        throw runtime_error("Nie masz wystarczającej ilości pieniędzy.");
     }
     return stawka;
 }
@@ -102,7 +102,7 @@ int wczytajLiczbe(int minimum, int maksimum){
     cout<<"Wybierz liczbę od "<<minimum<<" do "<<maksimum<<": ";
     string tekst;
     if (!getline(cin, tekst)) {
-        throw runtime_error("Nie udało sie odczytać wyboru.");
+        throw runtime_error("Nie udało się odczytać wyboru.");
     }
 
     Pieniadze liczba=tekstNaLiczbe(tekst);
@@ -159,7 +159,7 @@ int main(){
 
     while (true){
         if(bilans<MIN_STAWKA){
-            cout<<"\nZostało Ci za mało na minimalna stawkę. Bilans zostaje zresetowany do "<<BILANS_PO_RESECIE<<". Pozdrawiam.\n";
+            cout<<"\nZostało Ci za mało na minimalną stawkę. Bilans zostaje zresetowany do "<<BILANS_PO_RESECIE<<". Pozdrawiam.\n";
             bilans=BILANS_PO_RESECIE;
             try {
                 zapiszBilans(bilans);
@@ -193,7 +193,7 @@ int main(){
             }
         }
         catch (const exception& blad) {
-            cout<<"\nBlad: "<<blad.what()<<'\n';
+            cout<<"\nBłąd: "<<blad.what()<<'\n';
             cout<<"Runda anulowana. Spróbuj jeszcze raz.\n";
         }
     }
